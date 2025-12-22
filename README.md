@@ -8,20 +8,6 @@
 
 ## 📸 Screenshot (important!)
 <img width="800" height="500" alt="download" src="https://github.com/user-attachments/assets/ac0bf723-3790-4b92-960f-6b4fc7cbeed9" />
-
-Example:
-
-driving-game/
-├── index.html
-├── style.css
-├── game.js
-├── README.md
-└── screenshot.png ✅ (put your screenshot here)
-
-text
-
-When the file exists, GitHub will show it here automatically:
-
 ![Night Highway Screenshot](screenshot.png)
 
 ---

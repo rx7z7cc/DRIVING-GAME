@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚗 Driving Game by rx7z7cc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="sidebar">
+            <h1>rx7z7cc</h1>
+            <div class="stats">
+                <div>Score: <span id="scoreValue">0</span></div>
+                <div>Speed: <span id="speedValue">2.0</span></div>
+                <div>Level: <span id="levelValue">1</span></div>
+                <button id="pauseBtn">⏸️ Pause</button>
+            </div>
+            <div class="controls">
+                <h3>🎮 Controls</h3>
+                <p>← → Arrow Keys</p>
+                <p>W A S D Keys</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
